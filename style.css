@@ -1,0 +1,69 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif; /* Not default font */
+  margin: 20px;
+  background: #f7f9fb;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  color: #0b5a46;
+}
+
+/* Custom link style */
+a {
+  text-decoration: none; /* Remove underline */
+  color: #1e88e5;       /* Custom color */
+  transition: 0.3s;     /* Smooth hover effect */
+}
+
+a:hover {
+  color: #0b4a75;
+  padding-left: 4px;    /* Unique hover animation */
+}
+
+/* Image styling */
+img {
+  border: 3px solid #2a607f;
+  border-radius: 12px;  /* Rounded corners */
+  width: 250px;
+  display: block;
+  margin: 10px 0;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #aaa;
+  padding: 8px;
+}
+
+/* Every second row alternate color */
+tbody tr:nth-child(even) {
+  background-color: #e3f2fd;
+}
+
+/* Remove default list bullets */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Custom bullet style */
+ul li::before {
+  content: "• ";
+  color: #2a607f;
+  font-weight: bold;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #555;
+}
